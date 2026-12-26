@@ -1,0 +1,10 @@
+dic. 20, 2026 2:36:54 P. M. hudson.remoting.Launcher createEngine
+INFORMACIÓN: Setting up agent: nodoslavetest
+dic. 20, 2026 2:36:54 P. M. hudson.remoting.Engine startEngine
+INFORMACIÓN: Using Remoting version: 3386.v353e57a_1b_ea_0
+dic. 20, 2026 2:36:54 P. M. org.jenkinsci.remoting.engine.WorkDirManager initializeWorkDir
+INFORMACIÓN: Using C:\Users\andre\OneDrive\Documentos\DevOps\DVO30NOV26-main\SESION3\remoting as a remoting work directory
+dic. 20, 2026 2:36:54 P. M. hudson.remoting.Launcher$CuiListener status
+INFORMACIÓN: WebSocket connection open
+dic. 20, 2026 2:36:54 P. M. hudson.remoting.Launcher$CuiListener status
+INFORMACIÓN: Connected
